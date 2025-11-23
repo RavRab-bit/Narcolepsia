@@ -1,0 +1,14 @@
+Cambios realizados en esta ultima versión...
+
+Se aumento la dificultad (Green es mucho mas agresivo)
+Se arreglaron las preguntas de programación y se pusieron mas sencillas
+Se aumento la dificultad (CD de los botones)
+Se agrego historia
+Se agrego que la historia completa en 21 archivos de audio que se dan aleatoriamente al perder
+Se agregaron audios
+El juego trata de perder
+No se pudo agregar mas, no hay mas tiempo
+
+
+El juego lo probo alguien joven que no tenia idea de programación y perdia muy seguido
+El juego trata sobre aprendizaje intuitivo y rápido, no se da ningún tipo de guía para el juego, se trata de eso, perder una y otra y otra vez hasta aprender (Como un FNAF)...
